@@ -18,7 +18,7 @@
     "version-packages": "changeset version && node scripts/sync-version.mjs && pnpm install --lockfile-only && pnpm build"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "@types/node": "^26.6.6",
     "esbuild": "^0.28.2",
