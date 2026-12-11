@@ -9,7 +9,7 @@
     "report": "node runner/report.ts"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "2.1.333",
-    "playwright": "1.65.1"
+    "@anthropic-ai/claude-code": "2.1.337",
+    "playwright": "1.65.2"
   }
 }
